@@ -1,0 +1,8 @@
+.env
+data/*.db
+data/*.db-journal
+renders/
+__pycache__/
+*.pyc
+.venv/
+venv/
